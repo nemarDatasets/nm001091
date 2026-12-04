@@ -1,0 +1,33 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
+  "session1_dose_mg": {
+    "Description": "Freebase DMT dose administered in Session 1",
+    "Units": "mg"
+  },
+  "session2_dose_mg": {
+    "Description": "Freebase DMT dose administered in Session 2",
+    "Units": "mg"
+  },
+  "included_ecg": {
+    "Description": "Whether ECG signal met inclusion quality in D'Amelio et al. (2026)"
+  },
+  "included_eda": {
+    "Description": "Whether EDA/GSR signal met inclusion quality in D'Amelio et al. (2026)"
+  },
+  "included_resp": {
+    "Description": "Whether respiration belt signal met inclusion quality in D'Amelio et al. (2026)"
+  },
+  "included_tet": {
+    "Description": "Whether Temporal Experience Tracing report was included"
+  },
+  "session1_dose_guess_mg": {
+    "Description": "Participant blinded guess of Session 1 DMT dose",
+    "Units": "mg"
+  },
+  "session2_dose_guess_mg": {
+    "Description": "Participant blinded guess of Session 2 DMT dose",
+    "Units": "mg"
+  }
+}

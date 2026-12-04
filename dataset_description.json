@@ -1,0 +1,50 @@
+{
+  "Name": "Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Tomás Ariel D'Amelio",
+    "Tomás Gil Garbagnoli",
+    "Jerónimo Rodríguez Cuello",
+    "Evan Lewis-Healey",
+    "Carla Pallavicini",
+    "Federico Cavanna",
+    "Nicolás Marcelo Bruno",
+    "Laura Alethia De La Fuente",
+    "Stephanie Müller",
+    "Débora Copa",
+    "Tristan Bekinschtein",
+    "Diego Vidaurre",
+    "Enzo Tagliazucchi"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "Acknowledgements": "We thank the participants who took part in this study and the facilitator who assisted them during the sessions.",
+  "HowToAcknowledge": "Please cite the dataset DOI (10.5281/zenodo.19893951) and the associated article: D'Amelio et al. (2026), Multimodal autonomic arousal tracks dose-dependent affective dynamics during the acute effects of DMT (submitted).",
+  "Funding": [
+    "Marie Skłodowska-Curie COFUND, Grant Agreement No 101126533 (European Union)",
+    "PICT-2019-02294 (Agencia I+D+i, Argentina)",
+    "ANID/FONDECYT Regular 1220995 (Chile)"
+  ],
+  "EthicsApprovals": [
+    "Research Ethics Committee at Hospital General de Agudos José María Ramos Mejía, Buenos Aires, Argentina (code CE000005). Conducted in accordance with the Declaration of Helsinki."
+  ],
+  "ReferencesAndLinks": [
+    "https://github.com/tomdamelio/dmt-emotions",
+    "Lewis-Healey, E. et al. Time-resolved neural and experience dynamics of medium- and high-dose N,N-dimethyltryptamine. Journal of Cognitive Neuroscience (2025). doi:10.1162/jocn.a.2423",
+    "https://zenodo.org/records/23111171"
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.19893950",
+      "URL": "https://zenodo.org/records/23111171"
+    }
+  ],
+  "Version": "1.0.0"
+}

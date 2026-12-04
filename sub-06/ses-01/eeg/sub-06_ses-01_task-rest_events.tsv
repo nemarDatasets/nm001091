@@ -1,0 +1,5 @@
+onset	duration	trial_type	value	sample
+555.32	0.004	New Segment/	2	138830
+555.32	0.004	Comment/Buffer Overflow	1	138830
+555.38	0.004	New Segment/	2	138845
+555.38	0.004	Comment/Buffer Overflow	1	138845

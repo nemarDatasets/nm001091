@@ -1,0 +1,19 @@
+{
+  "TaskName": "rest",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 250.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 561.936,
+  "RecordingType": "continuous",
+  "EEGReference": "FCz (BrainAmp ExG MR, 28 scalp channels)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 28,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 3,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Resting state eyes closed (Session 1 baseline)"
+}
