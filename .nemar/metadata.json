@@ -1,0 +1,126 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Tomás Ariel D'Amelio": {
+      "orcid": "0000-0001-7947-2024"
+    },
+    "Tomás Gil Garbagnoli": {},
+    "Jerónimo Rodríguez Cuello": {},
+    "Evan Lewis-Healey": {
+      "orcid": "0000-0002-5914-5277"
+    },
+    "Carla Pallavicini": {
+      "orcid": "0000-0001-9589-7735"
+    },
+    "Federico Cavanna": {
+      "orcid": "0000-0001-8135-6479"
+    },
+    "Nicolás Marcelo Bruno": {
+      "orcid": "0000-0001-8822-8146"
+    },
+    "Laura Alethia De La Fuente": {
+      "orcid": "0000-0002-5689-1709"
+    },
+    "Stephanie Müller": {
+      "orcid": "0009-0007-3137-6958"
+    },
+    "Débora Copa": {},
+    "Tristan Bekinschtein": {
+      "orcid": "0000-0001-5501-8628"
+    },
+    "Diego Vidaurre": {
+      "orcid": "0000-0002-9650-2229"
+    },
+    "Enzo Tagliazucchi": {
+      "orcid": "0000-0003-0421-9993"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.19893950",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001091",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001091",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1162/jocn.a.2423",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "European Union",
+      "award_number": "101126533",
+      "award_title": "Marie Skłodowska-Curie COFUND"
+    },
+    {
+      "funder_name": "Agencia I+D+i, Argentina",
+      "award_number": "PICT-2019-02294"
+    },
+    {
+      "funder_name": "ANID/FONDECYT",
+      "award_number": "1220995"
+    }
+  ],
+  "title": "Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.47 GB (154 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset provides multimodal recordings from 19 healthy adults in a within-participant 2 × 2 design studying the acute effects of inhaled N,N-dimethyltryptamine (DMT) at 20 mg and 40 mg. It includes 28-channel scalp EEG, EOG, ECG, electrodermal activity and respiration, together with time-resolved retrospective phenomenological reports (Temporal Experience Tracing) of 15 experiential dimensions. Raw BrainVision recordings, preprocessed peripheral physiology derivatives and source data for the associated article are provided.",
+  "methods_description": "Each participant completed two semi-naturalistic sessions, each with a 10-minute eyes-closed resting baseline followed by inhalation of 20 mg or 40 mg freebase DMT and 20 minutes of post-inhalation recording, with dose order counterbalanced. Signals were acquired at 250 Hz with a Brain Products BrainAmp ExG MR amplifier (36 channels). Participants retrospectively traced 15 experiential dimensions on a continuous canvas after each block (Temporal Experience Tracing, sampled at 0.25 Hz).",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "N,N-Dimethyltryptamine",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004130"
+    },
+    {
+      "term": "psychedelics"
+    },
+    {
+      "term": "electrodermal activity"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "phenomenology"
+    },
+    {
+      "term": "autonomic arousal"
+    }
+  ],
+  "source_hash": "7dc0f0d4ff14bee3d9cf2f0b9143d31e03846f7190d5827bf64fb1877d53f91a"
+}
