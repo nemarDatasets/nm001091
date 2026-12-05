@@ -9,7 +9,7 @@ This repository contains the raw and preprocessed multimodal brain (EEG, EOG), p
 
 > **Note on scope of analyses.** Although the article above analyses only the peripheral physiological signals (ECG, EDA, respiration) together with the phenomenological reports, the deposited recordings also include 28 scalp-EEG channels and 2 EOG channels acquired simultaneously from the same participants. The EEG component of this dataset is analysed in the companion publication Lewis-Healey et al. (2025, *Journal of Cognitive Neuroscience*; doi:10.1162/jocn.a.2423). Both papers draw on the same raw BrainVision recordings deposited here.
 
-If you use these data, please cite both this dataset (DOI: 10.5281/zenodo.19893951) and the associated article.
+If you use these data, please cite both this dataset (DOI: 10.5281/zenodo.23111171) and the associated article.
 
 ---
 
@@ -240,3 +240,7 @@ Converted to BIDS EEG (`DatasetType`: `raw`) using MNE-BIDS without altering the
 ## At a glance
 
 - 19 participant(s); 2 session(s); 76 EEG recording(s); task(s): dmt, rest; device (sidecar): Brain Products; sampling 250.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Exact source version
+
+Converted from Zenodo record 23111171, version 1.1.0 (DOI 10.5281/zenodo.23111171, https://zenodo.org/records/23111171). The all-versions (concept) DOI 10.5281/zenodo.19893950 is listed here only as a pointer to the other releases; the data in this deposit come from version 1.1.0.

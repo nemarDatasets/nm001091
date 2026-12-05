@@ -1,2 +1,6 @@
+1.0.1 2026-12-05
+  - pinned the exact upstream Zenodo version 1.1.0 (10.5281/zenodo.23111171) in SourceDatasets, ReferencesAndLinks and README.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-12-04
   - Initial clean BIDS release (CC-BY-4.0) prepared from source repository.
