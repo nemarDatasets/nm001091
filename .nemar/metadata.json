@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)",
-  "description": "A multimodal dataset of the acute effects of N,N-dimethyltryptamine (DMT) in 19 healthy adults, with simultaneous EEG, EOG, ECG, electrodermal activity and respiration recordings and time-resolved phenomenological reports. Each participant completed two sessions in counterbalanced order, with 20 mg or 40 mg of inhaled freebase DMT. Each session included a 10-minute eyes-closed resting baseline and 20 minutes of post-inhalation recording. Experience was traced retrospectively on 15 dimensions with the Temporal Experience Tracing (TET) method. Preprocessed peripheral physiology derivatives and source data for the associated article's figures are also included.",
+  "description": "BrainVision recordings (EEG, EOG, ECG, respiration belt and electrodermal activity, 36 channels at 250 Hz) of 19 healthy adults during two sessions of inhaled freebase DMT (20 mg and 40 mg, counterbalanced order). Each session has a 10-minute eyes-closed resting baseline (task-rest) and about 20 minutes of post-inhalation recording (task-dmt), 76 recordings in all. Converted to BIDS from version 1.1.0 of the Zenodo record; the record's phenomenological (TET) reports, preprocessed physiology derivatives and figure source data are not included.",
   "methods_description": "Recordings were made with a Brain Products BrainAmp ExG MR amplifier at 250 Hz. The 36 channels comprised 28 scalp EEG, 2 EOG, ECG, cardiac-reference EKG, respiration belt and EDA/GSR channels. Each of two semi-naturalistic sessions began with a 10-minute eyes-closed resting baseline, followed by inhalation of 20 mg or 40 mg freebase DMT and 20 minutes of recording. After each block, participants retrospectively traced 15 experiential dimensions over time (TET, sampled at 0.25 Hz).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -72,7 +72,7 @@
     {
       "identifier": "10.5281/zenodo.19893950",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001091",

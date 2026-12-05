@@ -6,7 +6,7 @@
   "SoftwareFilters": "n/a",
   "RecordingDuration": 1321.336,
   "RecordingType": "continuous",
-  "EEGReference": "FCz (BrainAmp ExG MR, 28 scalp channels)",
+  "EEGReference": "not stated in the source record",
   "EEGGround": "n/a",
   "EEGPlacementScheme": "based on the extended 10/20 system",
   "EEGChannelCount": 28,

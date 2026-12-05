@@ -1,3 +1,13 @@
+1.0.2 2026-12-05
+  - README rewritten for this BIDS tree. It no longer describes the Zenodo record's zip layout, and no longer says that the .vmrk files keep a New Segment acquisition timestamp: no acquisition date or clock time is kept in any file. The README now states what the source held (start-of-recording New Segment markers with timestamps, amplifier comment section) and what was kept (the six mid-recording segment boundaries and Buffer Overflow comments, without timestamps, in events.tsv).
+  - Every recording was compared with its source file in original.zip of version 1.1.0: all samples are the same physical values. Units corrected where the stored values are in volts: channel Eog in all recordings, and channels 35-36 (labelled '36'/'37' in µV in the source) in the six session-1 recordings of sub-01 to sub-03 (.vhdr unit and channels.tsv units V). RESP and GSR descriptions name the source units (ARU, µS).
+  - channels.tsv low_cutoff/high_cutoff now taken per channel from each source header (10 s time constant = 0.0159 Hz and 1000 Hz; DC for RESP and GSR; n/a where the header has no amplifier table).
+  - EEGReference set to "not stated in the source record" (it named FCz, which no source document states).
+  - RecordingType set to discontinuous for the six recordings with a mid-recording segment boundary.
+  - Removed derivatives/neuralreport (an automated quality-control summary added during conversion, not part of the source).
+  - sourcedata/README and .nemar/metadata.json now cite version 1.1.0 (10.5281/zenodo.23111171) as the source and describe only what is in this tree.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-05
   - pinned the exact upstream Zenodo version 1.1.0 (10.5281/zenodo.23111171) in SourceDatasets, ReferencesAndLinks and README.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).

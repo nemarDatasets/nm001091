@@ -1,37 +1,37 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-Fp1	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-Fp2	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-F3	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-F4	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-C3	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-C4	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-P3	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-P4	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-O1	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-O2	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-F7	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-F8	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-T7	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-T8	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-P7	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-P8	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-Fz	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-Cz	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-Pz	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-FC2	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-CP1	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-CP2	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-FC5	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-FC6	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-CP5	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-CP6	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-TP9	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-TP10	EEG	uV	0.015915494309189534	1000.0	ElectroEncephaloGram	250.0	good	n/a
-Eog	MISC	n/a	0.015915494309189534	1000.0	Unconnected auxiliary BrainAmp channel	250.0	good	n/a
-Ekg1	ECG	uV	0.015915494309189534	1000.0	Cardiac reference electrode 1	250.0	good	n/a
-Ekg2	ECG	uV	0.015915494309189534	1000.0	Cardiac reference electrode 2	250.0	good	n/a
-ECG	ECG	uV	0.015915494309189534	1000.0	Modified lead II bipolar ECG channel	250.0	good	n/a
-R_EYE	EOG	uV	0.015915494309189534	1000.0	Right EOG channel	250.0	good	n/a
-L_EYE	EOG	uV	0.015915494309189534	1000.0	Left EOG channel	250.0	good	n/a
-RESP	MISC	n/a	0.015915494309189534	1000.0	Thoracic effort belt respiration signal	250.0	good	n/a
-GSR	MISC	n/a	0.015915494309189534	1000.0	Finger skin conductance (EDA/GSR) signal	250.0	good	n/a
+Fp1	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+Fp2	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+F3	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+F4	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+C3	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+C4	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+P3	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+P4	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+O1	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+O2	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+F7	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+F8	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+T7	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+T8	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+P7	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+P8	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+Fz	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+Cz	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+Pz	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+FC2	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+CP1	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+CP2	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+FC5	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+FC6	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+CP5	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+CP6	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+TP9	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+TP10	EEG	uV	0.015915494309189534	1000	ElectroEncephaloGram	250.0	good	n/a
+Eog	MISC	V	0.015915494309189534	1000	Unconnected auxiliary BrainAmp channel (source label Eog, not used by the authors); values stored in volts	250.0	good	n/a
+Ekg1	ECG	uV	0.015915494309189534	1000	Cardiac reference electrode 1	250.0	good	n/a
+Ekg2	ECG	uV	0.015915494309189534	1000	Cardiac reference electrode 2	250.0	good	n/a
+ECG	ECG	uV	0.015915494309189534	1000	Modified lead II bipolar ECG channel	250.0	good	n/a
+R_EYE	EOG	uV	0.015915494309189534	1000	Right EOG channel	250.0	good	n/a
+L_EYE	EOG	uV	0.015915494309189534	1000	Left EOG channel	250.0	good	n/a
+RESP	MISC	V	0.015915494309189534	1000	Channel 35; the source header labels it '36' with unit µV; named RESP following the source README channel layout; values stored in volts (source value in µV x 1e-6)	250.0	good	n/a
+GSR	MISC	V	0.015915494309189534	1000	Channel 36; the source header labels it '37' with unit µV; named GSR following the source README channel layout; values stored in volts (source value in µV x 1e-6)	250.0	good	n/a

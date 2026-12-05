@@ -1,37 +1,37 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-Fp1	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Fp2	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-F3	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-F4	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-C3	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-C4	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-P3	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-P4	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-O1	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-O2	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-F7	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-F8	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-T7	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-T8	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-P7	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-P8	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Fz	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Cz	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Pz	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-FC2	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-CP1	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-CP2	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-FC5	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-FC6	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-CP5	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-CP6	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-TP9	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-TP10	EEG	uV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Eog	MISC	n/a	0.0	125.0	Unconnected auxiliary BrainAmp channel	250.0	good	n/a
-Ekg1	ECG	uV	0.0	125.0	Cardiac reference electrode 1	250.0	good	n/a
-Ekg2	ECG	uV	0.0	125.0	Cardiac reference electrode 2	250.0	good	n/a
-ECG	ECG	uV	0.0	125.0	Modified lead II bipolar ECG channel	250.0	good	n/a
-R_EYE	EOG	uV	0.0	125.0	Right EOG channel	250.0	good	n/a
-L_EYE	EOG	uV	0.0	125.0	Left EOG channel	250.0	good	n/a
-RESP	MISC	n/a	0.0	125.0	Thoracic effort belt respiration signal	250.0	good	n/a
-GSR	MISC	n/a	0.0	125.0	Finger skin conductance (EDA/GSR) signal	250.0	good	n/a
+Fp1	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+Fp2	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+F3	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+F4	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+C3	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+C4	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+P3	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+P4	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+O1	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+O2	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+F7	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+F8	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+T7	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+T8	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+P7	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+P8	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+Fz	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+Cz	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+Pz	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+FC2	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+CP1	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+CP2	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+FC5	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+FC6	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+CP5	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+CP6	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+TP9	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+TP10	EEG	uV	n/a	n/a	ElectroEncephaloGram	250.0	good	n/a
+Eog	MISC	V	n/a	n/a	Unconnected auxiliary BrainAmp channel (source label Eog, not used by the authors); values stored in volts	250.0	good	n/a
+Ekg1	ECG	uV	n/a	n/a	Cardiac reference electrode 1	250.0	good	n/a
+Ekg2	ECG	uV	n/a	n/a	Cardiac reference electrode 2	250.0	good	n/a
+ECG	ECG	uV	n/a	n/a	Modified lead II bipolar ECG channel	250.0	good	n/a
+R_EYE	EOG	uV	n/a	n/a	Right EOG channel	250.0	good	n/a
+L_EYE	EOG	uV	n/a	n/a	Left EOG channel	250.0	good	n/a
+RESP	MISC	n/a	n/a	n/a	Thoracic effort belt respiration signal; source header label RESP, unit ARU (arbitrary respiration units), values unchanged	250.0	good	n/a
+GSR	MISC	n/a	n/a	n/a	Finger skin conductance (EDA/GSR) signal; source header label GSR, unit given as µs (microsiemens), values unchanged	250.0	good	n/a

@@ -1,6 +1,8 @@
-# Source Metadata
+# Source metadata
 
-- Title (repository metadata): Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)
-- Source URL: https://zenodo.org/records/23111171
-- Source DOI: 10.5281/zenodo.19893950
-- License (repository metadata): CC-BY-4.0
+- Title (Zenodo record): Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)
+- Converted version: 1.1.0, https://zenodo.org/records/23111171 (DOI 10.5281/zenodo.23111171)
+- All-versions (concept) DOI of the record, for reference only: 10.5281/zenodo.19893950
+- Licence (Zenodo record): CC-BY-4.0
+
+No source file is kept in this folder. The BrainVision recordings in the BIDS tree were converted from `original/physiology/` inside `original.zip` of that version; see the README for what was and was not converted.
