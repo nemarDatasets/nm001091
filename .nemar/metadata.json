@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)",
+  "description": "A multimodal dataset of the acute effects of N,N-dimethyltryptamine (DMT) in 19 healthy adults, with simultaneous EEG, EOG, ECG, electrodermal activity and respiration recordings and time-resolved phenomenological reports. Each participant completed two sessions in counterbalanced order, with 20 mg or 40 mg of inhaled freebase DMT. Each session included a 10-minute eyes-closed resting baseline and 20 minutes of post-inhalation recording. Experience was traced retrospectively on 15 dimensions with the Temporal Experience Tracing (TET) method. Preprocessed peripheral physiology derivatives and source data for the associated article's figures are also included.",
+  "methods_description": "Recordings were made with a Brain Products BrainAmp ExG MR amplifier at 250 Hz. The 36 channels comprised 28 scalp EEG, 2 EOG, ECG, cardiac-reference EKG, respiration belt and EDA/GSR channels. Each of two semi-naturalistic sessions began with a 10-minute eyes-closed resting baseline, followed by inhalation of 20 mg or 40 mg freebase DMT and 20 minutes of recording. After each block, participants retrospectively traced 15 experiential dimensions over time (TET, sampled at 0.25 Hz).",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Tomás Ariel D'Amelio": {
       "orcid": "0000-0001-7947-2024"
@@ -36,6 +41,33 @@
       "orcid": "0000-0003-0421-9993"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "N,N-Dimethyltryptamine",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004130"
+    },
+    {
+      "term": "psychedelics"
+    },
+    {
+      "term": "autonomic arousal"
+    },
+    {
+      "term": "electrodermal activity"
+    },
+    {
+      "term": "Temporal Experience Tracing"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.19893950",
@@ -56,6 +88,11 @@
       "identifier": "10.1162/jocn.a.2423",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.5281/zenodo.23111171",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -73,14 +110,11 @@
       "award_number": "1220995"
     }
   ],
-  "title": "Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.47 GB (154 files)"
   ],
@@ -91,36 +125,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset provides multimodal recordings from 19 healthy adults in a within-participant 2 × 2 design studying the acute effects of inhaled N,N-dimethyltryptamine (DMT) at 20 mg and 40 mg. It includes 28-channel scalp EEG, EOG, ECG, electrodermal activity and respiration, together with time-resolved retrospective phenomenological reports (Temporal Experience Tracing) of 15 experiential dimensions. Raw BrainVision recordings, preprocessed peripheral physiology derivatives and source data for the associated article are provided.",
-  "methods_description": "Each participant completed two semi-naturalistic sessions, each with a 10-minute eyes-closed resting baseline followed by inhalation of 20 mg or 40 mg freebase DMT and 20 minutes of post-inhalation recording, with dose order counterbalanced. Signals were acquired at 250 Hz with a Brain Products BrainAmp ExG MR amplifier (36 channels). Participants retrospectively traced 15 experiential dimensions on a continuous canvas after each block (Temporal Experience Tracing, sampled at 0.25 Hz).",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "N,N-Dimethyltryptamine",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004130"
-    },
-    {
-      "term": "psychedelics"
-    },
-    {
-      "term": "electrodermal activity"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    },
-    {
-      "term": "phenomenology"
-    },
-    {
-      "term": "autonomic arousal"
-    }
-  ],
-  "source_hash": "7dc0f0d4ff14bee3d9cf2f0b9143d31e03846f7190d5827bf64fb1877d53f91a"
+  "source_hash": "186b66afa88330b17567e546df2e74bcc57b2de21e6df92e10263ba9c104cdb2"
 }
