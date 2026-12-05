@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)",
-  "description": "BrainVision recordings (EEG, EOG, ECG, respiration belt and electrodermal activity, 36 channels at 250 Hz) of 19 healthy adults during two sessions of inhaled freebase DMT (20 mg and 40 mg, counterbalanced order). Each session has a 10-minute eyes-closed resting baseline (task-rest) and about 20 minutes of post-inhalation recording (task-dmt), 76 recordings in all. Converted to BIDS from version 1.1.0 of the Zenodo record; the record's phenomenological (TET) reports, preprocessed physiology derivatives and figure source data are not included.",
-  "methods_description": "Recordings were made with a Brain Products BrainAmp ExG MR amplifier at 250 Hz. The 36 channels comprised 28 scalp EEG, 2 EOG, ECG, cardiac-reference EKG, respiration belt and EDA/GSR channels. Each of two semi-naturalistic sessions began with a 10-minute eyes-closed resting baseline, followed by inhalation of 20 mg or 40 mg freebase DMT and 20 minutes of recording. After each block, participants retrospectively traced 15 experiential dimensions over time (TET, sampled at 0.25 Hz).",
+  "description": "A multimodal dataset of scalp EEG, EOG, ECG, respiration and electrodermal activity recorded in 19 healthy adults during two sessions of inhaled freebase DMT (20 mg and 40 mg, counterbalanced). Each session includes a 10-minute eyes-closed resting baseline followed by 20 minutes of post-inhalation recording. The BIDS conversion contains 76 BrainVision recordings and a participants table with dose and guessed-dose information.",
+  "methods_description": "Within-participant design with two sessions at least 14 days apart. Each session began with a 10-minute eyes-closed resting baseline, followed by inhalation of 20 mg or 40 mg freebase DMT and 20 minutes of recording. Data were acquired at 250 Hz with 36 channels using a Brain Products BrainAmp ExG MR amplifier and BrainVision Recorder, and converted to BIDS with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,25 +54,25 @@
       "term": "psychedelics"
     },
     {
-      "term": "autonomic arousal"
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
     },
     {
       "term": "electrodermal activity"
     },
     {
-      "term": "Temporal Experience Tracing"
+      "term": "respiration"
     },
     {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+      "term": "autonomic arousal"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.19893950",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001091",
@@ -97,9 +97,8 @@
   ],
   "funding_references": [
     {
-      "funder_name": "European Union",
-      "award_number": "101126533",
-      "award_title": "Marie Skłodowska-Curie COFUND"
+      "funder_name": "European Union (Marie Skłodowska-Curie COFUND)",
+      "award_number": "101126533"
     },
     {
       "funder_name": "Agencia I+D+i, Argentina",
@@ -116,11 +115,10 @@
     "eeg"
   ],
   "sizes": [
-    "2.47 GB (154 files)"
+    "2.47 GB (230 files)"
   ],
   "formats": [
     ".eeg",
-    ".html",
     ".json",
     ".md",
     ".tsv",
@@ -128,5 +126,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "186b66afa88330b17567e546df2e74bcc57b2de21e6df92e10263ba9c104cdb2"
+  "source_hash": "57c9e7498a0991bd7b4e38f725760a411e918d5c4d0a6d7e319451cf68702dd7"
 }
