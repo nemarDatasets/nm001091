@@ -1,3 +1,8 @@
+1.0.3 2026-12-11
+  - Pinned SourceDatasets Version "1.1.0" for Zenodo record 23111171 (10.5281/zenodo.23111171), added .gitattributes, and generated sanitized regular-Git derivatives/neuralreport/.
+  - Preserved v1.0.2 README BrainVision timestamp/New Segment documentation answering 2026-12-05 denial (no acquisition date or clock time retained in .vmrk/.vhdr/*_scans.tsv).
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-05
   - README rewritten for this BIDS tree. It no longer describes the Zenodo record's zip layout, and no longer says that the .vmrk files keep a New Segment acquisition timestamp: no acquisition date or clock time is kept in any file. The README now states what the source held (start-of-recording New Segment markers with timestamps, amplifier comment section) and what was kept (the six mid-recording segment boundaries and Buffer Overflow comments, without timestamps, in events.tsv).
   - Every recording was compared with its source file in original.zip of version 1.1.0: all samples are the same physical values. Units corrected where the stored values are in volts: channel Eog in all recordings, and channels 35-36 (labelled '36'/'37' in µV in the source) in the six session-1 recordings of sub-01 to sub-03 (.vhdr unit and channels.tsv units V). RESP and GSR descriptions name the source units (ARU, µS).
