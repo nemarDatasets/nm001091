@@ -1,3 +1,6 @@
+1.0.4 2026-12-13
+  - Update metadata date.
+
 1.0.3 2026-12-11
   - Pinned SourceDatasets Version "1.1.0" for Zenodo record 23111171 (10.5281/zenodo.23111171), added .gitattributes, and generated sanitized regular-Git derivatives/neuralreport/.
   - Preserved v1.0.2 README BrainVision timestamp/New Segment documentation answering 2026-12-05 denial (no acquisition date or clock time retained in .vmrk/.vhdr/*_scans.tsv).

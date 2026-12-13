@@ -3,16 +3,16 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
-    "Tomás Ariel D'Amelio",
-    "Tomás Gil Garbagnoli",
-    "Jerónimo Rodríguez Cuello",
+    "Tom\u00e1s Ariel D'Amelio",
+    "Tom\u00e1s Gil Garbagnoli",
+    "Jer\u00f3nimo Rodr\u00edguez Cuello",
     "Evan Lewis-Healey",
     "Carla Pallavicini",
     "Federico Cavanna",
-    "Nicolás Marcelo Bruno",
+    "Nicol\u00e1s Marcelo Bruno",
     "Laura Alethia De La Fuente",
-    "Stephanie Müller",
-    "Débora Copa",
+    "Stephanie M\u00fcller",
+    "D\u00e9bora Copa",
     "Tristan Bekinschtein",
     "Diego Vidaurre",
     "Enzo Tagliazucchi"
@@ -27,12 +27,12 @@
   "Acknowledgements": "We thank the participants who took part in this study and the facilitator who assisted them during the sessions.",
   "HowToAcknowledge": "Please cite the dataset DOI (10.5281/zenodo.23111171) and the associated article: D'Amelio et al. (2026), Multimodal autonomic arousal tracks dose-dependent affective dynamics during the acute effects of DMT (submitted).",
   "Funding": [
-    "Marie Skłodowska-Curie COFUND, Grant Agreement No 101126533 (European Union)",
+    "Marie Sk\u0142odowska-Curie COFUND, Grant Agreement No 101126533 (European Union)",
     "PICT-2019-02294 (Agencia I+D+i, Argentina)",
     "ANID/FONDECYT Regular 1220995 (Chile)"
   ],
   "EthicsApprovals": [
-    "Research Ethics Committee at Hospital General de Agudos José María Ramos Mejía, Buenos Aires, Argentina (code CE000005). Conducted in accordance with the Declaration of Helsinki."
+    "Research Ethics Committee at Hospital General de Agudos Jos\u00e9 Mar\u00eda Ramos Mej\u00eda, Buenos Aires, Argentina (code CE000005). Conducted in accordance with the Declaration of Helsinki."
   ],
   "ReferencesAndLinks": [
     "https://github.com/tomdamelio/dmt-emotions",
@@ -48,5 +48,5 @@
       "Version": "1.1.0"
     }
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }
