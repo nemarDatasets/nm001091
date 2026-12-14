@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)",
-  "description": "A BIDS conversion of multimodal recordings from 19 healthy adults during the acute effects of inhaled freebase N,N-dimethyltryptamine (DMT). It contains scalp EEG, EOG, ECG, respiration belt and electrodermal activity from two sessions per participant (20 mg and 40 mg doses, counterbalanced), each with a 10-minute eyes-closed resting baseline followed by 20 minutes of post-inhalation recording. The dataset supports analyses of brain, autonomic and phenomenological dynamics under DMT.",
-  "methods_description": "Within-participant design with two sessions at least 14 days apart. Each session began with a 10-minute eyes-closed resting baseline, followed by inhalation of 20 mg or 40 mg freebase DMT and 20 minutes of recording. Data were acquired at 250 Hz with a Brain Products BrainAmp ExG MR amplifier and BrainVision Recorder (28 scalp EEG channels plus EOG, ECG, respiration and GSR). Recordings were converted to BIDS with MNE-BIDS.",
+  "description": "This dataset is a BIDS conversion of multimodal recordings from 19 healthy adults during two sessions of inhaled freebase DMT (20 mg and 40 mg, counterbalanced order). It includes scalp EEG, EOG, ECG, respiration belt and electrodermal activity, with a 10-minute eyes-closed resting baseline followed by 20 minutes of post-inhalation recording. It supports study of the autonomic, neural and experiential dynamics of the acute effects of DMT.",
+  "methods_description": "Within-participant design with two sessions at least 14 days apart. Each session began with a 10-minute eyes-closed resting baseline, followed by a single inhalation of 20 mg or 40 mg freebase DMT and 20 minutes of recording. Data were recorded at 250 Hz with a Brain Products BrainAmp ExG MR amplifier and BrainVision Recorder, covering 28 scalp EEG channels plus EOG, ECG, respiration and galvanic skin response channels. Recordings were converted to BIDS with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -127,5 +127,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3f2d265771ec0701a8722dfcde06024adf4cee15054ac909b7a27c920803cff5"
+  "source_hash": "8164719934bdf25eaa38d730b58786b88ab5c0a6e7c520105e8e84eb7ef3f628"
 }
