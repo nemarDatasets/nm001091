@@ -31,7 +31,7 @@ Within-participant design: each participant took part in two sessions, at least 
 ## Markers, timestamps and acquisition dates
 
 - In the source, every `.vmrk` file begins with a `New Segment` marker that carries the full acquisition date and time, and the `.vhdr` comment section holds the amplifier setup and an impedance table with a clock time. Six source recordings also contain a second `New Segment` marker with its own timestamp after a `Buffer Overflow` comment (three markers in one of them).
-- In this conversion no acquisition date or clock time is kept. The `.vmrk` files contain no markers, the `.vhdr` comment section is empty, and `acq_time` in `*_scans.tsv` is `n/a`.
+- In this conversion no acquisition date or clock time is kept. None of the 76 committed `.vmrk` files contains a `New Segment` marker or any date/time stamp (70 `.vmrk` files contain zero `Mk` markers; the 6 discontinuous recordings listed below carry only 14 untimed `Stimulus` (`S  1` / `S  2`) markers written by MNE-BIDS to mark segment boundaries and buffer overflows), the `.vhdr` comment section is empty across all 76 recordings, and `acq_time` in `*_scans.tsv` is `n/a` throughout.
 - The six mid-recording segment starts and their `Buffer Overflow` comments are kept, without timestamps, in the `*_events.tsv` of those recordings (`sub-05` `ses-01` `task-dmt`, `sub-06` `ses-01` `task-rest`, `sub-07` `ses-01` `task-rest`, `sub-07` `ses-02` `task-dmt`, `sub-18` `ses-01` `task-rest`, `sub-20` `ses-02` `task-rest`). Data on either side of these boundaries are joined end to end, so these six recordings are marked `RecordingType` `discontinuous`. No other recording has an events file.
 
 ## Not included
@@ -40,7 +40,7 @@ From the Zenodo record, only the BrainVision recordings and the participants tab
 
 ## Ethics
 
-The source record states: "Research Ethics Committee at Hospital General de Agudos José María Ramos Mejía, Buenos Aires, Argentina (code CE000005). Conducted in accordance with the Declaration of Helsinki. All participants provided written informed consent." The first two sentences are recorded in `EthicsApprovals`, as in the source record's own dataset_description.json.
+The source record (`README.md`, §7) states: "Approval: Research Ethics Committee at Hospital General de Agudos José María Ramos Mejía, Buenos Aires, Argentina (code CE000005). Conducted in accordance with the Declaration of Helsinki. All participants provided written informed consent." This complete approval and informed-consent statement is recorded verbatim in `EthicsApprovals` of `dataset_description.json`.
 
 ## Citation
 

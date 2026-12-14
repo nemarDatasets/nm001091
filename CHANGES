@@ -1,3 +1,8 @@
+1.0.5 2026-12-14
+  - Update EthicsApprovals in dataset_description.json and README.md to quote the complete verbatim approval and consent statement from the Zenodo v1.1.0 record README (§7), including "Approval:" and written informed consent.
+  - Reconcile README.md marker wording to distinguish the 70 empty .vmrk files from the 6 discontinuous recordings whose .vmrk files retain 14 untimed MNE-BIDS Stimulus boundary markers (S  1 / S  2) with zero New Segment timestamps.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-13
   - Update metadata date.
 
