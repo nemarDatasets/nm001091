@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001091-blue)](https://doi.org/10.82901/nemar.nm001091)
+
 # Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)
 
 BIDS conversion of the BrainVision recordings of the Zenodo record "Multimodal brain, autonomic and phenomenological data for the acute effects of N,N-dimethyltryptamine (DMT)" (D'Amelio et al.), version 1.1.0: scalp EEG, EOG, ECG, respiration belt and electrodermal activity recorded together in 19 healthy adults during two sessions of inhaled freebase DMT.
